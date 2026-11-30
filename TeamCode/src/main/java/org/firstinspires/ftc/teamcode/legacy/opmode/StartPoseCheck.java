@@ -1,11 +1,11 @@
-package org.firstinspires.ftc.teamcode.opmode;
+package org.firstinspires.ftc.teamcode.legacy.opmode;
 
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
-import org.firstinspires.ftc.teamcode.robot.StartPose;
-import org.firstinspires.ftc.teamcode.robot.Turret;
-import org.firstinspires.ftc.teamcode.robot.Wedge;
+import org.firstinspires.ftc.teamcode.legacy.robot.StartPose;
+import org.firstinspires.ftc.teamcode.legacy.robot.Turret;
+import org.firstinspires.ftc.teamcode.legacy.robot.Wedge;
 
 /**
  * 시작 자세(INIT) 검증 · 값 찾기. 오토·TeleOp 과 똑같은 순서(StartPose)로 움직인다.

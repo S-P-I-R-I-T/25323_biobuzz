@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.sketch;
+package org.firstinspires.ftc.teamcode.legacy.sketch;
 
 import dev.nextftc.robot.Telemetry;
 import dev.nextftc.robot.opmode.BulkReadHook;

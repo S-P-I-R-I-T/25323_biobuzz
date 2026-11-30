@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.robot;
+package org.firstinspires.ftc.teamcode.legacy.robot;
 
 /**
  * 슬루 레이트 리미터: 명령 값이 갑자기 바뀌지 않고 정해진 속도로만 따라가게 한다.

@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.opmode;
+package org.firstinspires.ftc.teamcode.legacy.opmode;
 
 import com.qualcomm.hardware.gobilda.GoBildaPinpointDriver;
 import com.qualcomm.hardware.rev.RevHubOrientationOnRobot;
@@ -12,11 +12,11 @@ import com.qualcomm.robotcore.hardware.Servo;
 import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
 import org.firstinspires.ftc.robotcore.external.navigation.YawPitchRollAngles;
-import org.firstinspires.ftc.teamcode.robot.Drive;
-import org.firstinspires.ftc.teamcode.robot.HardwareNames;
-import org.firstinspires.ftc.teamcode.robot.Intake;
-import org.firstinspires.ftc.teamcode.robot.Turret;
-import org.firstinspires.ftc.teamcode.robot.Wedge;
+import org.firstinspires.ftc.teamcode.legacy.robot.Drive;
+import org.firstinspires.ftc.teamcode.legacy.robot.HardwareNames;
+import org.firstinspires.ftc.teamcode.legacy.robot.Intake;
+import org.firstinspires.ftc.teamcode.legacy.robot.Turret;
+import org.firstinspires.ftc.teamcode.legacy.robot.Wedge;
 
 import java.util.ArrayList;
 import java.util.List;

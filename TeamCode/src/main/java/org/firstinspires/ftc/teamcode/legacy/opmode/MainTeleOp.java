@@ -1,16 +1,16 @@
-package org.firstinspires.ftc.teamcode.opmode;
+package org.firstinspires.ftc.teamcode.legacy.opmode;
 
 import com.qualcomm.hardware.lynx.LynxModule;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
-import org.firstinspires.ftc.teamcode.robot.Drive;
-import org.firstinspires.ftc.teamcode.robot.Intake;
-import org.firstinspires.ftc.teamcode.robot.Shooter;
-import org.firstinspires.ftc.teamcode.robot.StartPose;
-import org.firstinspires.ftc.teamcode.robot.Turret;
-import org.firstinspires.ftc.teamcode.robot.Wedge;
+import org.firstinspires.ftc.teamcode.legacy.robot.Drive;
+import org.firstinspires.ftc.teamcode.legacy.robot.Intake;
+import org.firstinspires.ftc.teamcode.legacy.robot.Shooter;
+import org.firstinspires.ftc.teamcode.legacy.robot.StartPose;
+import org.firstinspires.ftc.teamcode.legacy.robot.Turret;
+import org.firstinspires.ftc.teamcode.legacy.robot.Wedge;
 
 /**
  * 25323 대회용 TeleOp.

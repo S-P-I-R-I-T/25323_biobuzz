@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.robot;
+package org.firstinspires.ftc.teamcode.legacy.robot;
 
 /**
  * 25323 로봇의 하드웨어 이름과 포트. 이름은 여기 한 곳에서만 정한다.

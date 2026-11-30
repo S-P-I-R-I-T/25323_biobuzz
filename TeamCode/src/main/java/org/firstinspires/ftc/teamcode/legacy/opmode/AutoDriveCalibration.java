@@ -1,12 +1,12 @@
-package org.firstinspires.ftc.teamcode.opmode;
+package org.firstinspires.ftc.teamcode.legacy.opmode;
 
 import com.bylazar.configurables.annotations.Configurable;
 import com.qualcomm.hardware.lynx.LynxModule;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
-import org.firstinspires.ftc.teamcode.robot.Drive;
-import org.firstinspires.ftc.teamcode.robot.TimedDrive;
+import org.firstinspires.ftc.teamcode.legacy.robot.Drive;
+import org.firstinspires.ftc.teamcode.legacy.robot.TimedDrive;
 
 /**
  * 오토 주행 속도 재기 (TimedDrive.FORWARD_IPS / STRAFE_IPS).

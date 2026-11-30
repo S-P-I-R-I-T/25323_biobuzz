@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.opmode;
+package org.firstinspires.ftc.teamcode.legacy.opmode;
 
 import com.bylazar.configurables.annotations.Configurable;
 import com.qualcomm.hardware.lynx.LynxModule;
@@ -6,13 +6,13 @@ import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
-import org.firstinspires.ftc.teamcode.robot.Drive;
-import org.firstinspires.ftc.teamcode.robot.Intake;
-import org.firstinspires.ftc.teamcode.robot.Shooter;
-import org.firstinspires.ftc.teamcode.robot.StartPose;
-import org.firstinspires.ftc.teamcode.robot.TimedDrive;
-import org.firstinspires.ftc.teamcode.robot.Turret;
-import org.firstinspires.ftc.teamcode.robot.Wedge;
+import org.firstinspires.ftc.teamcode.legacy.robot.Drive;
+import org.firstinspires.ftc.teamcode.legacy.robot.Intake;
+import org.firstinspires.ftc.teamcode.legacy.robot.Shooter;
+import org.firstinspires.ftc.teamcode.legacy.robot.StartPose;
+import org.firstinspires.ftc.teamcode.legacy.robot.TimedDrive;
+import org.firstinspires.ftc.teamcode.legacy.robot.Turret;
+import org.firstinspires.ftc.teamcode.legacy.robot.Wedge;
 
 /**
  * 오토 (RED / BLUE 공용): 상향 셀 앞에서 미리 실은 공 발사 → 시간 × 파워로 LOADING ZONE 주차 (Pinpoint 없이, 11/21).

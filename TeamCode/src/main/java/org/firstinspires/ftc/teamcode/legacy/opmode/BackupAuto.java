@@ -1,16 +1,16 @@
-package org.firstinspires.ftc.teamcode.opmode;
+package org.firstinspires.ftc.teamcode.legacy.opmode;
 
 import com.bylazar.configurables.annotations.Configurable;
 import com.qualcomm.hardware.lynx.LynxModule;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 
-import org.firstinspires.ftc.teamcode.robot.Drive;
-import org.firstinspires.ftc.teamcode.robot.Intake;
-import org.firstinspires.ftc.teamcode.robot.StartPose;
-import org.firstinspires.ftc.teamcode.robot.TimedDrive;
-import org.firstinspires.ftc.teamcode.robot.Turret;
-import org.firstinspires.ftc.teamcode.robot.Wedge;
+import org.firstinspires.ftc.teamcode.legacy.robot.Drive;
+import org.firstinspires.ftc.teamcode.legacy.robot.Intake;
+import org.firstinspires.ftc.teamcode.legacy.robot.StartPose;
+import org.firstinspires.ftc.teamcode.legacy.robot.TimedDrive;
+import org.firstinspires.ftc.teamcode.legacy.robot.Turret;
+import org.firstinspires.ftc.teamcode.legacy.robot.Wedge;
 
 /**
  * 백업 오토 (RED / BLUE 공용): 발사 없이 LOADING ZONE 옆 구석에서 시작해 앞으로 조금 가서 주차만 한다.

@@ -1,8 +1,5 @@
-package org.firstinspires.ftc.teamcode.sketch;
+package org.firstinspires.ftc.teamcode.legacy.sketch;
 
-import androidx.annotation.NonNull;
-
-import java.util.Collections;
 import java.util.Set;
 
 import dev.nextftc.robot.Mechanism;
