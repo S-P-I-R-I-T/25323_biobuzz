@@ -24,7 +24,7 @@ public class MoveMechanism implements Mechanism {
     NextServo shootcover = new NextServo("shootcover");
     NextMotor shooter = new NextMotor("shooter");
 
-    NextMotor countershooter= new NextMotor("countershooter");
+    NextServo turretspin= new NextServo("turretspin");
 
     double yaw;
 
@@ -46,7 +46,6 @@ public class MoveMechanism implements Mechanism {
 
         fl.setDirection(NextMotor.Direction.REVERSE);
         rl.setDirection(NextMotor.Direction.REVERSE);
-        countershooter.setDirection(NextMotor.Direction.REVERSE);
 
         rl.setZeroPowerBehavior(NextMotor.ZeroPowerBehavior.BRAKE);
         rr.setZeroPowerBehavior(NextMotor.ZeroPowerBehavior.BRAKE);
@@ -155,7 +154,6 @@ public class MoveMechanism implements Mechanism {
                 if(time.seconds() > 1.7)
                 {
                     shootcover.setPosition(0.5);
-                    countershooter.setThrottle(0.3);
                     intake.setThrottle(0.7);
                 }
             }
@@ -168,13 +166,20 @@ public class MoveMechanism implements Mechanism {
         });
     }
 
+    public Command turretspin(Gamepad gamepad1) {
+        return infinite(() ->
+        {
+            double currentangle = 0;
 
+            if (gamepad1.right_stick_x > 0.7) {
+                currentangle = currentangle + 0.03;
+            }
 
+            if (gamepad1.right_stick_x < -0.7) {
+                currentangle = currentangle + -0.03;
+            }
 
-
-
-
-
-
-
+            turretspin.setPosition(currentangle);
+        });
+    }
 }
