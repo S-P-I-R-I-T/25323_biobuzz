@@ -4,10 +4,13 @@ import com.pedropathing.ivy.Command;
 import com.qualcomm.hardware.rev.RevHubOrientationOnRobot;
 import com.qualcomm.robotcore.hardware.Gamepad;
 import com.qualcomm.robotcore.hardware.IMU;
+import com.qualcomm.robotcore.util.ElapsedTime;
+import dev.nextftc.hardware.actuators.NextServo;
 
 import org.firstinspires.ftc.robotcore.external.navigation.AngleUnit;
 
 import dev.nextftc.hardware.actuators.NextMotor;
+import dev.nextftc.hardware.actuators.NextServo;
 import dev.nextftc.hardware.sensors.NextIMU;
 import dev.nextftc.robot.Mechanism;
 import dev.nextftc.robot.drive.DriveCommands;
@@ -17,10 +20,17 @@ public class MoveMechanism implements Mechanism {
     NextMotor rr = new NextMotor("rr");
     NextMotor fl = new NextMotor("fl");
     NextMotor fr = new NextMotor("fr");
+    NextMotor intake = new NextMotor("intake");
+    NextServo shootcover = new NextServo("shootcover");
+    NextMotor shooter = new NextMotor("shooter");
+
+    NextMotor countershooter= new NextMotor("countershooter");
 
     double yaw;
 
     double deno;
+
+    ElapsedTime time = new ElapsedTime();
 
 
 
@@ -36,10 +46,15 @@ public class MoveMechanism implements Mechanism {
 
         fl.setDirection(NextMotor.Direction.REVERSE);
         rl.setDirection(NextMotor.Direction.REVERSE);
+        countershooter.setDirection(NextMotor.Direction.REVERSE);
+
         rl.setZeroPowerBehavior(NextMotor.ZeroPowerBehavior.BRAKE);
         rr.setZeroPowerBehavior(NextMotor.ZeroPowerBehavior.BRAKE);
         fl.setZeroPowerBehavior(NextMotor.ZeroPowerBehavior.BRAKE);
         fr.setZeroPowerBehavior(NextMotor.ZeroPowerBehavior.BRAKE);
+
+        intake.setZeroPowerBehavior(NextMotor.ZeroPowerBehavior.BRAKE);
+        shooter.setZeroPowerBehavior(NextMotor.ZeroPowerBehavior.BRAKE);
 
         imu.initialize(new IMU.Parameters(new RevHubOrientationOnRobot(RevHubOrientationOnRobot.LogoFacingDirection.RIGHT , RevHubOrientationOnRobot.UsbFacingDirection.UP)));
 
@@ -90,4 +105,76 @@ public class MoveMechanism implements Mechanism {
         rr.setThrottle((y+x-turn)/deno*power);
     });
     }
+
+
+    public Command intake(Gamepad gamepad2) {
+        return infinite(() ->
+        {
+            boolean intakebutton = gamepad2.a;
+            double power = intakebutton ? 0.7 : 0;
+
+            intake.setThrottle(power);
+
+
+        });
+    }
+
+    public Command unintake(Gamepad gamepad2) {
+        return infinite(() ->
+        {
+            boolean unintakebutton = gamepad2.y;
+            double power = unintakebutton ? -0.7 : 0;
+
+            intake.setThrottle(power);
+
+
+        });
+    }
+
+    public Command shooter (Gamepad gamepad2) {
+        return infinite(()->
+        {
+            boolean ShooterButton = gamepad2.b;
+
+            if(ShooterButton)
+            {
+                time.reset();
+
+                if(time.seconds() > 0.5)
+                {
+                    shooter.setThrottle(0.33);
+                }
+                if(time.seconds() > 1)
+                {
+                    shooter.setThrottle(0.66);
+                }
+                if(time.seconds() > 1.5)
+                {
+                    shooter.setThrottle(0.99);
+                }
+                if(time.seconds() > 1.7)
+                {
+                    shootcover.setPosition(0.5);
+                    countershooter.setThrottle(0.3);
+                    intake.setThrottle(0.7);
+                }
+            }
+            else
+            {
+                shooter.setThrottle(0.2);
+                shootcover.setPosition(0);
+                intake.setThrottle(0);
+            }
+        });
+    }
+
+
+
+
+
+
+
+
+
+
 }
